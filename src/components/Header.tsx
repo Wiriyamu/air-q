@@ -35,7 +35,7 @@ export function Header() {
         <div className="flex items-center space-x-2">
           <Button variant="ghost" size="icon" asChild>
             <a
-              href="https://github.com"
+              href="https://github.com/Wiriyamu/air-q"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
